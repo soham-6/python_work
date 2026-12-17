@@ -1,0 +1,5 @@
+In Python you can store values in variables.
+In Python you can store characters in strings.
+In Python you can store various entitites in lists.
+In Python you can store key-value pairs in dictionaries.
+In Python you can build functions to form reusable blocks of code.
